@@ -58,6 +58,7 @@ I write up the builds at [letscode.adelpro.us.kg](https://letscode.adelpro.us.kg
 ## Elsewhere
 
 - GitHub: [github.com/adelpro](https://github.com/adelpro)
+- LinkedIn: [linkedin.com/in/adelpro](https://www.linkedin.com/in/adelpro)
 - X: [x.com/adelpro](https://www.x.com/adelpro)
 - Hashnode: [hashnode.com/@adelpro](https://hashnode.com/@adelpro)
 - Peerlist: [peerlist.io/adelpro](https://peerlist.io/adelpro)
