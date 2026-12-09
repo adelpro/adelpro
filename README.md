@@ -4,16 +4,19 @@ I build open-source Quran software, Arabic-first interfaces, and MCP/AI develope
 
 <p>
   <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/algeria.md#adelpro">
-    <img height="26" src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/algeria/adelpro.svg" alt="Top GitHub Users in Algeria">
+    <img width="172" src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/algeria/adelpro.svg" alt="Top GitHub Users in Algeria">
   </a>
   <a href="https://community.itqan.dev/u/28">
-    <img height="26" src="https://img.shields.io/badge/Itqan_Community-adelpro-064e3b?style=flat-square&labelColor=1b1f23" alt="Itqan Community Profile">
+    <img src="https://img.shields.io/badge/Itqan-Community-064e3b?style=for-the-badge&labelColor=1b1f23" alt="Itqan Community Profile">
+  </a>
+  <a href="https://www.linkedin.com/in/adelpro">
+    <img src="https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge&labelColor=1b1f23" alt="Follow on LinkedIn">
   </a>
   <a href="https://github.com/adelpro?tab=repositories&sort=stargazers">
-    <img height="26" src="https://img.shields.io/github/stars/adelpro?label=Stars&style=flat-square&logo=github&color=24292f&labelColor=1b1f23" alt="GitHub Stars">
+    <img src="https://img.shields.io/github/stars/adelpro?label=Stars&style=for-the-badge&logo=github&color=24292f&labelColor=1b1f23" alt="GitHub Stars">
   </a>
   <a href="https://github.com/adelpro?tab=followers">
-    <img height="26" src="https://img.shields.io/github/followers/adelpro?label=Followers&style=flat-square&logo=github&color=24292f&labelColor=1b1f23" alt="GitHub Followers">
+    <img src="https://img.shields.io/github/followers/adelpro?label=Followers&style=for-the-badge&logo=github&color=24292f&labelColor=1b1f23" alt="GitHub Followers">
   </a>
 </p>
 
