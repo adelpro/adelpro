@@ -49,11 +49,11 @@ I build open-source Quran software, Arabic-first interfaces, and MCP/AI develope
 ## Recently Active
 
 <!-- AUTO:RECENT:START -->
+- [**open-tilawa**](https://github.com/adelpro/open-tilawa) — Self-hostable infrastructure for the Open Tilawa WebTorrent stack: a peer-to-peer Quran recitation player… (`★3` · updated 2026-12-10)
+- [**open-quran-view**](https://github.com/adelpro/open-quran-view) — High-performance universal Quran rendering library using Quran Foundation API. open-quran-view provides… (`★17` · updated 2026-12-10)
+- [**open-tarteel**](https://github.com/adelpro/open-tarteel) — Open Tarteel is an open-source Quran application designed to provide an optimal Quran audio streaming… (`★52` · updated 2026-12-09)
 - [**open-mushaf-native**](https://github.com/adelpro/open-mushaf-native) — Open-Mushaf Native is a modern Quran Mushaf application built with Expo and React Native, designed for… (`★46` · updated 2026-12-09)
-- [**open-tilawa**](https://github.com/adelpro/open-tilawa) — Self-hostable infrastructure for the Open Tilawa WebTorrent stack: a peer-to-peer Quran recitation player… (`★3` · updated 2026-12-06)
 - [**open-tarteel-tv**](https://github.com/adelpro/open-tarteel-tv) — Open Tarteel TV is a modern, open-source TV app for browsing and listening to Quran recitations on TV… (`★9` · updated 2026-12-04)
-- [**open-tarteel**](https://github.com/adelpro/open-tarteel) — Open Tarteel is an open-source Quran application designed to provide an optimal Quran audio streaming… (`★51` · updated 2026-11-29)
-- [**mushaf-imad-expo**](https://github.com/adelpro/mushaf-imad-expo) — A React Native Quran reading application built with Expo, featuring page-by-page Quran rendering with… (`★23` · updated 2026-11-18)
 <!-- AUTO:RECENT:END -->
 
 ## Recent Accepted Contributions
@@ -81,9 +81,9 @@ I write technical articles and build notes on [Itqan Community](https://communit
 <!-- AUTO:WRITING:START -->
 **Itqan Community**
 
-- [تلاوة 2.0 - إصدار تجريبي: الميزات والتحسينات](https://community.itqan.dev/d/1041) (`2026-11-30`)
+- [خاصية تتبّع التلاوة لرواية ورش في Open Tarteel v2](https://community.itqan.dev/d/1089) (`2026-12-09`)
+- [ترتيل 2.0 - إصدار تجريبي: الميزات والتحسينات](https://community.itqan.dev/d/1041) (`2026-11-30`)
 - [ما بين الفكرة وسياقها المجتمعي: كيف نعطي الذكاء الاصطناعي السياق الصحيح](https://community.itqan.dev/d/1002) (`2026-11-19`)
-- [رفيق تلاوة: إضافة لتطبيق تلاوة تُبقي التلاوات تُوزَّع بعد أن تُغلق الصفحة](https://community.itqan.dev/d/995) (`2026-11-16`)
 
 **Let's Code**
 
