@@ -49,7 +49,7 @@ I build open-source Quran software, Arabic-first interfaces, and MCP/AI develope
 ## Recently Active
 
 <!-- AUTO:RECENT:START -->
-- [**open-quran-view**](https://github.com/adelpro/open-quran-view) — High-performance universal Quran rendering library using Quran Foundation API. open-quran-view provides… (`★17` · updated 2026-12-11)
+- [**open-quran-view**](https://github.com/adelpro/open-quran-view) — High-performance universal Quran rendering library using Quran Foundation API. open-quran-view provides… (`★17` · updated 2026-12-12)
 - [**open-tilawa**](https://github.com/adelpro/open-tilawa) — Self-hostable infrastructure for the Open Tilawa WebTorrent stack: a peer-to-peer Quran recitation player… (`★3` · updated 2026-12-10)
 - [**open-tarteel**](https://github.com/adelpro/open-tarteel) — Open Tarteel is an open-source Quran application designed to provide an optimal Quran audio streaming… (`★52` · updated 2026-12-09)
 - [**open-mushaf-native**](https://github.com/adelpro/open-mushaf-native) — Open-Mushaf Native is a modern Quran Mushaf application built with Expo and React Native, designed for… (`★46` · updated 2026-12-09)
